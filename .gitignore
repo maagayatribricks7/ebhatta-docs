@@ -1,0 +1,8 @@
+# macOS
+.DS_Store
+
+# IntelliJ / Android Studio
+.idea/
+
+# OS files
+Thumbs.db
