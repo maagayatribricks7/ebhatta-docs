@@ -1,2 +1,3 @@
-# ebhatta-docs
-Official legal documents and support pages for eBhatta ERP.
+# eBhatta Docs
+
+Official legal documentation website for eBhatta ERP.
