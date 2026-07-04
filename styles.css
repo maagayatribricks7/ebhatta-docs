@@ -365,7 +365,7 @@ a:focus-visible {
 
   margin-bottom: 40px;
 
-  padding: 56px 32px;
+  padding: 42px 32px;
 
   text-align: center;
 
@@ -568,6 +568,10 @@ a:focus-visible {
 .contact-box {
 
   text-align: center;
+
+  padding-top: 22px;
+
+  padding-bottom: 22px;
 
 }
 
